@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fce8f2">
+<title>عالم السماسيمو</title>
+<style>
+:root{--pink:#f8d9e8;--rose:#b84d83;--purple:#8064a8;--ink:#49364e;--cream:#fffafc}
+*{box-sizing:border-box} body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#fff 0 5%,transparent 25%),linear-gradient(145deg,#fff8fb,#f3eaff 55%,#fff0f4);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#c98bb2 1px,transparent 1px);background-size:28px 28px}
+main{width:min(760px,92%);margin:28px auto 55px;position:relative}
+header{text-align:center;padding:18px 8px 10px}.eyebrow{letter-spacing:2px;color:var(--rose);font-size:.78rem;font-weight:bold}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);margin:8px 0;color:#a64278;text-shadow:0 4px 0 #fff}
+.subtitle{font-size:1.05rem;line-height:1.9;color:#755d83}
+.card{background:#ffffffd9;border:1px solid #f0d5e5;border-radius:26px;padding:clamp(20px,5vw,34px);box-shadow:0 18px 55px #98638b18;backdrop-filter:blur(8px);margin:18px 0}
+.center{text-align:center}.ornament{font-size:2rem;letter-spacing:10px;margin:6px}
+h2{color:#a64278;margin:0 0 12px;font-size:1.55rem}.lead{font-size:1.1rem;line-height:2}
+p{line-height:2}.muted{color:#8b7890;font-size:.9rem}
+button{border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(120deg,#b84d83,#8d70b7);color:white;font-size:1rem;font-weight:bold;cursor:pointer;box-shadow:0 7px 18px #9a5a922e;margin:6px;transition:.2s}
+button:hover{transform:translateY(-2px)}button.secondary{background:#f7e8f1;color:#944675;box-shadow:none;border:1px solid #edcddd}
+.hidden{display:none!important}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
+.tile{background:#fff5fa;border:1px solid #f0d8e7;border-radius:18px;padding:18px 12px;text-align:center;font-size:1.05rem}
+.tile b{display:block;font-size:1.8rem;margin-bottom:8px}
+.progress{height:7px;background:#f1dfeb;border-radius:20px;overflow:hidden;margin:16px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#ba6a9b,#9b84c4);transition:.4s}
+.answer{display:block;width:100%;border-radius:15px;background:#fff7fb;color:#704c70;border:1px solid #efd9e7;box-shadow:none;text-align:right}
+.answer.correct{background:#e9f7ed;border-color:#b9dfc4;color:#28653c}
+.final{background:linear-gradient(145deg,#fff4fa,#f1eaff);border:1px solid #e8cde4}
+footer{text-align:center;color:#9b8298;font-size:.85rem;margin-top:24px}
+.sparkle{position:fixed;pointer-events:none;animation:float 8s ease-in-out infinite;opacity:.55;font-size:22px}@keyframes float{50%{transform:translateY(-20px) rotate(15deg)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr}.lead{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="sparkle" style="top:8%;left:7%">✦</div><div class="sparkle" style="top:30%;right:5%;animation-delay:2s">♡</div><div class="sparkle" style="bottom:12%;left:9%;animation-delay:4s">✧</div>
+<main>
+<header>
+<div class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</div>
+<div class="ornament">🦋 ✨ 🌷</div>
+<h1>عالم السماسيمو</h1>
+<div class="subtitle">عالم صغير... لشخصية مش عادية<br>الدخول مسموح لصاحبة عيد الميلاد فقط 😂</div>
+</header>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<section class="card center" id="welcome">
+<div class="ornament">🎀 🔐 🎀</div>
+<h2>استني لحظة يا سماسيمو!</h2>
+<p class="lead">قبل ما تدخلي، محتاجين نتأكد إنك السماسيمو الأصلية...<br>مش أي حد يقدر يدخل العالم السري ده 😌</p>
+<p class="muted">ملحوظة: ممنوع اصطحاب النكد أو التفكير في المسؤوليات لمدة دقيقتين على الأقل.</p>
+<button onclick="show('intro',1)">أنا السماسيمو.. افتحوا البوابة ✨</button>
+</section>
+<section class="card hidden" id="intro">
+<div class="center"><div class="ornament">🌟 🏰 🌟</div><h2>أهلًا بصاحبة العالم!</h2></div>
+<p class="lead center">النهارده مش يوم عادي؛ النهارده عيد ميلاد واحدة عندها خلطة نادرة: عقل ذكي، أحلام كبيرة، روح جميلة، وجرعة شقاوة محتاجة رقابة دولية 😂</p>
+<p class="center">جهزتلك جولة صغيرة. كل باب وراه حاجة... وآخر باب مخبّي رسالة مخصوص ليكي.</p>
+<div class="center"><button onclick="show('kingdom',2)">يلا نبدأ الجولة 🚀</button></div>
+</section>
+<section class="card hidden" id="kingdom">
+<div class="center"><div class="ornament">🧠 ⭐</div><h2>مملكة الذكاء والطموح</h2></div>
+<p class="lead">في المملكة دي فيه قانون واحد: الأحلام الكبيرة ممنوع تصغر، والطموح ملوش سقف.</p>
+<p>عارف إن جواكي عقل يعرف يفكر، وطموح يخليكي تبصي لقدّام. أتمنى تفضلي مؤمنة بنفسك، وتوصلي لحاجات يمكن النهارده لسه بتتخيليها.</p>
+<div class="tile"><b>🏆</b>اللقب الرسمي: صاحبة المخ اللامع والأحلام اللي عاملة زحمة في السما.</div>
+<div class="center"><button onclick="show('quiz',3)">اختبار ذكاء السماسيمو 😎</button></div>
+</section>
+<section class="card hidden" id="quiz">
+<div class="center"><div class="ornament">🧩 😂</div><h2>اختبار السماسيمو العظيم</h2></div>
+<p class="center">سؤال واحد مهم جدًا لتحديد مصير المملكة:</p>
+<p><b>لو عندك 24 ساعة من غير أي مسؤوليات، هتعملي إيه؟</b></p>
+<button class="answer" onclick="quizAnswer(this)">أ. أنام وأصالح المخدة على اللي فات.</button>
+<button class="answer" onclick="quizAnswer(this)">ب. أحقق 17 هدف وأفتح 3 مشاريع.</button>
+<button class="answer" onclick="quizAnswer(this)">ج. أضحك وأتبسط وأسيب اليوم يفاجئني.</button>
+<p id="quizResult" class="center hidden">كل الإجابات مقبولة... لأن السماسيمو مش محتاجة تثبت ذكاءها أصلًا 😂💗</p>
+<div class="center"><button id="quizNext" class="hidden" onclick="show('fun',4)">تم اعتماد النتيجة رسميًا ✔️</button></div>
+</section>
+<section class="card hidden" id="fun">
+<div class="center"><div class="ornament">🤣 🎉</div><h2>كوكب الشقاوة</h2></div>
+<p class="lead center">تنبيه من إدارة الكوكب:</p>
+<div class="tile"><b>📢</b>تم تعيين السماسيمو وزيرةً لنشر البهجة، مع صلاحيات كاملة في الضحك والهزار وإفساد الجدية وقت اللزوم.</div>
+<p class="center">العقوبة في حالة العبوس: ابتسامة إجبارية لمدة 10 ثواني... والحكم نهائي 😂</p>
+<div class="center"><button onclick="show('garden',5)">زيارة حديقة الجمال 🌷</button></div>
+</section>
+<section class="card hidden" id="garden">
+<div class="center"><div class="ornament">🌸 🦋 🌸</div><h2>حديقة الجمال</h2></div>
+<p class="lead">الجمال مش بس ملامح؛ الجمال كمان في الروح، في طريقة الكلام، في خفة الظل، وفي إن الشخص يسيب أثر حلو من غير ما يحاول.</p>
+<p>أتمنى تفضلي شايفة الحلو اللي في نفسك، وتفتكري إنك تستاهلي كل خير وفرحة ونجاح.</p>
+<div class="center"><button onclick="show('letter',6)">افتحي غرفة الأسرار 💌</button></div>
+</section>
+<section class="card hidden" id="letter">
+<div class="center"><div class="ornament">💌 ✨</div><h2>غرفة الأسرار</h2></div>
+<p class="lead">فيه ناس وجودها في حياتنا بيخلّي الكلام أخف، والضحكة أسهل، واليوم ألطف.</p>
+<p>وأنا مبسوط إنك صديقة قريبة أقدر أتكلم معاها وأهزر معاها وأكون على طبيعتي. يمكن المسافة تمنعنا نحتفل سوا، لكن مش لازم تمنعني أقولك إن صداقتك غالية عندي.</p>
+<p>أتمنى لك سنة فيها خطوات تقرّبك من أحلامك، وناس تفرح قلبك، وأيام تليق بروحك الجميلة.</p>
+<div class="center"><button onclick="show('final',7)">وصلت للمفاجأة الأخيرة؟ 🎁</button></div>
+</section>
+<section class="card final center hidden" id="final">
+<div class="ornament">🎂 🎊 🦋</div>
+<h2>كل سنة وإنتِ طيبة يا سماسيمو!</h2>
+<p class="lead">يا رب سنتك الجديدة تكون مليانة نجاحات تفرّحك، وضحكات من القلب، ومفاجآت أحلى من كل توقعاتك.</p>
+<p>خلي أحلامك أكبر من السما، وثقتك في نفسك أكبر من أي تحدي، وضحكتك حاضرة حتى في الأيام اللي بتحاول تنكد عليكي.</p>
+<h2>عيد ميلاد سعيد يا صاحبة العالم 💗</h2>
+<p class="muted">وبكده تنتهي الجولة... لكن صلاحية السماسيمو في الشقاوة مستمرة مدى الحياة 😂</p>
+<button onclick="celebrate()">اضغطي هنا للاحتفال 🎉</button>
+<div id="confetti" class="hidden lead">🎉 🎊 🥳 🎈 💗 🦋 ✨ 🌷 🎉</div>
+</section>
+<footer>صُنع بمحبة... من صديق بعيد، لكن فاكر يومك 💗</footer>
+</main>
+<script>
+const ids=['welcome','intro','kingdom','quiz','fun','garden','letter','final'];
+function show(id,n){ids.forEach(x=>document.getElementById(x).classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.getElementById('bar').style.width=(n/7*100)+'%';window.scrollTo({top:0,behavior:'smooth'});}
+function quizAnswer(btn){document.querySelectorAll('.answer').forEach(b=>b.disabled=true);btn.classList.add('correct');document.getElementById('quizResult').classList.remove('hidden');document.getElementById('quizNext').classList.remove('hidden');}
+function celebrate(){document.getElementById('confetti').classList.remove('hidden');}
+</script>
+</body></html>
